@@ -1,5 +1,5 @@
 ---
-title: "Peluqueria Rohi"
+title: "Peluquería Rohi"
 url: /quetzaltenango/peluqueria-rohi/
 shop: cosméticos
 ---

@@ -1,5 +1,5 @@
 ---
-title: "El Figaro"
+title: "El Fígaro"
 url: /quetzaltenango/el-figaro/
 shop: peluquería
 ---
